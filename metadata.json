@@ -1,0 +1,17 @@
+{
+  "uuid": "force-layout@uno",
+  "name": "Per-App Keyboard Layout",
+  "description": "Switches the keyboard layout to the layout configured for the focused application's WM class (e.g. vicinae:us) and restores the previous layout on focus loss. Uses GNOME Shell's InputSourceManager API.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 7,
+  "settings-schema": "org.gnome.shell.extensions.force-layout",
+  "url": "https://github.com/kaliwoolf/gnome-per-app-layout"
+}

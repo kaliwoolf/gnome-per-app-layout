@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.force-layout" path="/org/gnome/shell/extensions/force-layout/">
+    <key name="app-layouts" type="as">
+      <default>['vicinae:us']</default>
+      <summary>Per-application layouts</summary>
+      <description>Entries of the form "window-class:layout", e.g. "vicinae:us". Matching is case-insensitive on the WM class.</description>
+    </key>
+    <key name="restore-on-blur" type="b">
+      <default>true</default>
+      <summary>Restore the previous layout when the app loses focus</summary>
+      <description>When enabled, the layout active before focusing the application is restored after focus leaves it.</description>
+    </key>
+    <key name="debug" type="b">
+      <default>false</default>
+      <summary>Verbose logging</summary>
+      <description>Log layout switching decisions to the journal.</description>
+    </key>
+  </schema>
+</schemalist>
