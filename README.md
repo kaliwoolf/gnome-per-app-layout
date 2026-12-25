@@ -4,6 +4,8 @@ A GNOME Shell extension that switches the keyboard layout automatically when an 
 
 For example, you can make the Vicinae launcher always open with English (`us`) while keeping Russian (`ru`) active everywhere else.
 
+![Per-App Keyboard Layout settings](screenshot.png)
+
 ## Features
 
 - Per-application layout rules matched by window WM class
